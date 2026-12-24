@@ -6,17 +6,17 @@ lang: en
 
 # Terms of use – Brzi Parking
 
-Last updated: 13 November 2026
+Last updated: 24 December 2026
 
 By using Brzi Parking you accept these terms. Contact: [brziparking@gmail.com](mailto:brziparking@gmail.com).
 
 ## 1. Unofficial app
 
-Brzi Parking is a free, **unofficial** app. It is not affiliated with JKP "Parking servis" Novi Sad, JKP "Parking servis" Beograd, JKP "Šumadija" Kragujevac, the City of Novi Sad, the City of Belgrade, the City of Kragujevac or any mobile operator, and they are not responsible for it.
+Brzi Parking is a free, **unofficial** app. It is not affiliated with JKP "Parking servis" Novi Sad, JKP "Parking servis" Beograd, JKP "Šumadija" Kragujevac, JKP "Parking" Subotica, the City of Novi Sad, the City of Belgrade, the City of Kragujevac, the City of Subotica or any mobile operator, and they are not responsible for it.
 
 ## 2. How paying works
 
-- The app only **prepares an SMS** to the zone's number with your licence plate. You send the message, and the city's parking company (JKP "Parking servis" in Novi Sad and Belgrade, JKP "Šumadija" in Kragujevac) charges for the parking through your mobile operator.
+- The app only **prepares an SMS** to the zone's number with your licence plate. You send the message, and the city's parking company (JKP "Parking servis" in Novi Sad and Belgrade, JKP "Šumadija" in Kragujevac, JKP "Parking" in Subotica) charges for the parking through your mobile operator.
 - "Sent" doesn't mean "paid". **Parking is paid only once the confirmation SMS arrives.** If no confirmation arrives, assume the parking is not paid.
 - The parking price, including the price of an extension where the city allows one, is set by the city's parking company, and the SMS price by your operator. Your operator charges both.
 - The amounts on the **Costs** screen are **approximate**: the app works them out from the zone's price list at the time of sending, not from your bill. They are not a bill or proof of payment, and they do not include what your operator charges for the SMS itself. Your operator's bill shows the exact amount.
@@ -58,6 +58,7 @@ We may change these terms; the new version applies from the date at the top. The
 - **Parking zones in Novi Sad:** the public map of JKP "Parking servis" Novi Sad, "Tehnička baza sistema naplate – Parkirališta i parkomati" ([parkingns.rs](https://parkingns.rs/)).
 - **Parking zones in Belgrade:** the public zone map "Zonski sistem parkiranja" and the street list of JKP "Parking servis" Beograd ([parking-servis.co.rs](https://www.parking-servis.co.rs/)).
 - **Parking zones in Kragujevac:** the public zone maps (Centar, Aerodrom, Vašarište) and the price list of JKP "Šumadija" Kragujevac ([jkpsumadija.rs](https://www.jkpsumadija.rs/)).
+- **Parking zones in Subotica:** the public zone maps, street lists and price list of JKP "Parking" Subotica ([suparking.rs](https://suparking.rs/)); splitting the zones by street uses data © OpenStreetMap contributors.
 - The date of the version used is shown in the app under About. The data has been processed (turned into coordinates) and may contain errors.
 - **Map alignment:** data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the ODbL.
 - **Map on Android:** [OpenFreeMap](https://openfreemap.org), © [OpenMapTiles](https://www.openmaptiles.org/), data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).

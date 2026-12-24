@@ -6,17 +6,17 @@ lang: sr-Latn
 
 # Uslovi korišćenja – Brzi Parking
 
-Poslednja izmena: 13. novembar 2026.
+Poslednja izmena: 24. decembar 2026.
 
 Korišćenjem aplikacije Brzi Parking prihvataš ove uslove. Kontakt: [brziparking@gmail.com](mailto:brziparking@gmail.com).
 
 ## 1. Nezvanična aplikacija
 
-Brzi Parking je besplatna, **nezvanična** aplikacija. Nije povezana sa JKP „Parking servis” Novi Sad, JKP „Parking servis” Beograd, JKP „Šumadija” Kragujevac, Gradom Novim Sadom, Gradom Beogradom, Gradom Kragujevcem niti sa mobilnim operaterima, i oni za nju ne odgovaraju.
+Brzi Parking je besplatna, **nezvanična** aplikacija. Nije povezana sa JKP „Parking servis” Novi Sad, JKP „Parking servis” Beograd, JKP „Šumadija” Kragujevac, JKP „Parking” Subotica, Gradom Novim Sadom, Gradom Beogradom, Gradom Kragujevcem, Gradom Suboticom niti sa mobilnim operaterima, i oni za nju ne odgovaraju.
 
 ## 2. Kako plaćanje radi
 
-- Aplikacija samo **priprema SMS** na broj zone sa tvojom registarskom oznakom. Poruku šalješ ti, a parking naplaćuje javno komunalno preduzeće za parking tog grada (JKP „Parking servis” u Novom Sadu i Beogradu, JKP „Šumadija” u Kragujevcu) preko tvog mobilnog operatera.
+- Aplikacija samo **priprema SMS** na broj zone sa tvojom registarskom oznakom. Poruku šalješ ti, a parking naplaćuje javno komunalno preduzeće za parking tog grada (JKP „Parking servis” u Novom Sadu i Beogradu, JKP „Šumadija” u Kragujevcu, JKP „Parking” u Subotici) preko tvog mobilnog operatera.
 - „Poslato” ne znači „plaćeno”. **Parking je plaćen tek kad stigne potvrdni SMS.** Ako potvrda ne stigne, smatraj da parking nije plaćen.
 - Cenu parkinga, uključujući cenu produženja tamo gde grad to dozvoljava, određuje javno komunalno preduzeće za parking tog grada, a cenu SMS poruke tvoj operater. Oba iznosa naplaćuje operater.
 - Iznosi u ekranu **Troškovi** su **okvirni**: aplikacija ih računa po cenovniku zone u trenutku slanja, a ne iz računa. Nisu račun ni potvrda plaćanja, i u njima nema cene SMS poruke kod operatera. Tačan iznos piše na računu tvog operatera.
@@ -58,6 +58,7 @@ Ove uslove možemo da izmenimo; nova verzija važi od datuma navedenog na vrhu. 
 - **Zone parkiranja u Novom Sadu:** javna mapa JKP „Parking servis” Novi Sad, „Tehnička baza sistema naplate – Parkirališta i parkomati” ([parkingns.rs](https://parkingns.rs/)).
 - **Zone parkiranja u Beogradu:** javna mapa zona „Zonski sistem parkiranja” i spisak ulica JKP „Parking servis” Beograd ([parking-servis.co.rs](https://www.parking-servis.co.rs/)).
 - **Zone parkiranja u Kragujevcu:** javne mape zona (Centar, Aerodrom, Vašarište) i cenovnik JKP „Šumadija” Kragujevac ([jkpsumadija.rs](https://www.jkpsumadija.rs/)).
+- **Zone parkiranja u Subotici:** javne mape zona, spiskovi ulica i cenovnik JKP „Parking” Subotica ([suparking.rs](https://suparking.rs/)); podela zona po ulicama je urađena uz podatke © OpenStreetMap contributors.
 - Datum korišćene verzije piše u aplikaciji, u odeljku O aplikaciji. Podaci su prerađeni (pretvoreni u koordinate) i mogu da sadrže greške.
 - **Poravnanje mape:** podaci © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), dostupni pod licencom ODbL.
 - **Mapa na Androidu:** [OpenFreeMap](https://openfreemap.org), © [OpenMapTiles](https://www.openmaptiles.org/), podaci © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).

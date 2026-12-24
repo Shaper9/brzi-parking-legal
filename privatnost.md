@@ -6,9 +6,9 @@ lang: sr-Latn
 
 # Politika privatnosti – Brzi Parking
 
-Poslednja izmena: 13. novembar 2026.
+Poslednja izmena: 24. decembar 2026.
 
-Brzi Parking („mi”) je besplatna aplikacija za plaćanje parkinga SMS porukom u Novom Sadu, Beogradu i Kragujevcu. Kontakt: [brziparking@gmail.com](mailto:brziparking@gmail.com).
+Brzi Parking („mi”) je besplatna aplikacija za plaćanje parkinga SMS porukom u Novom Sadu, Beogradu, Kragujevcu i Subotici. Kontakt: [brziparking@gmail.com](mailto:brziparking@gmail.com).
 
 ## Ukratko
 
@@ -45,7 +45,7 @@ Ovi podaci se čuvaju u lokalnoj bazi aplikacije i ne šalju se nama ni bilo kom
 
 ## SMS za plaćanje
 
-Kad platiš, aplikacija otvara tvoju aplikaciju za poruke sa pripremljenim SMS-om na broj zone (na primer 8212 u Novom Sadu, 9111 u Beogradu ili 8341 u Kragujevcu), a tekst poruke je tvoja registarska oznaka. Poruku šalješ ti, sa svog broja. Nju zatim obrađuju tvoj mobilni operater i JKP „Parking servis” Novi Sad, JKP „Parking servis” Beograd ili JKP „Šumadija” Kragujevac, zavisno od grada, prema svojim pravilima o privatnosti. Mi tu poruku ne vidimo.
+Kad platiš, aplikacija otvara tvoju aplikaciju za poruke sa pripremljenim SMS-om na broj zone (na primer 8212 u Novom Sadu, 9111 u Beogradu, 8341 u Kragujevcu ili 9241 u Subotici), a tekst poruke je tvoja registarska oznaka. Poruku šalješ ti, sa svog broja. Nju zatim obrađuju tvoj mobilni operater i JKP „Parking servis” Novi Sad, JKP „Parking servis” Beograd, JKP „Šumadija” Kragujevac ili JKP „Parking” Subotica, zavisno od grada, prema svojim pravilima o privatnosti. Mi tu poruku ne vidimo.
 
 ## Ažuriranje podataka o zonama
 

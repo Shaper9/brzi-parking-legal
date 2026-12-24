@@ -6,9 +6,9 @@ lang: en
 
 # Privacy policy – Brzi Parking
 
-Last updated: 13 November 2026
+Last updated: 24 December 2026
 
-Brzi Parking ("we") is a free app for paying for parking by SMS in Novi Sad, Belgrade and Kragujevac, Serbia. Contact: [brziparking@gmail.com](mailto:brziparking@gmail.com).
+Brzi Parking ("we") is a free app for paying for parking by SMS in Novi Sad, Belgrade, Kragujevac and Subotica, Serbia. Contact: [brziparking@gmail.com](mailto:brziparking@gmail.com).
 
 ## In short
 
@@ -45,7 +45,7 @@ This data is kept in the app's local database and is not sent to us or anyone el
 
 ## The payment SMS
 
-When you pay, the app opens your messaging app with an SMS ready to send to the zone's number (for example 8212 in Novi Sad, 9111 in Belgrade or 8341 in Kragujevac), and the message text is your licence plate. You send the message from your own number. It is then handled by your mobile operator and by JKP "Parking servis" Novi Sad, JKP "Parking servis" Beograd or JKP "Šumadija" Kragujevac, depending on the city, under their own privacy rules. We never see it.
+When you pay, the app opens your messaging app with an SMS ready to send to the zone's number (for example 8212 in Novi Sad, 9111 in Belgrade, 8341 in Kragujevac or 9241 in Subotica), and the message text is your licence plate. You send the message from your own number. It is then handled by your mobile operator and by JKP "Parking servis" Novi Sad, JKP "Parking servis" Beograd, JKP "Šumadija" Kragujevac or JKP "Parking" Subotica, depending on the city, under their own privacy rules. We never see it.
 
 ## Zone data updates
 

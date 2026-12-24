@@ -5,7 +5,7 @@ permalink: /
 
 # Brzi Parking
 
-Plaćanje parkinga SMS porukom u Novom Sadu, Beogradu i Kragujevcu. / Pay for parking by SMS in Novi Sad, Belgrade and Kragujevac.
+Plaćanje parkinga SMS porukom u Novom Sadu, Beogradu, Kragujevcu i Subotici. / Pay for parking by SMS in Novi Sad, Belgrade, Kragujevac and Subotica.
 
 **Srpski**
 
