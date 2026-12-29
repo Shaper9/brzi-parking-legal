@@ -6,7 +6,7 @@ lang: sr-Latn
 
 # Politika privatnosti – Brzi Parking
 
-Poslednja izmena: 24. decembar 2026.
+Poslednja izmena: 29. decembar 2026.
 
 Brzi Parking („mi”) je besplatna aplikacija za plaćanje parkinga SMS porukom u Novom Sadu, Beogradu, Kragujevcu i Subotici. Kontakt: [brziparking@gmail.com](mailto:brziparking@gmail.com).
 
@@ -59,13 +59,13 @@ Da bi nove ili izmenjene zone stigle do tebe bez ažuriranja aplikacije, aplikac
 Da bi prikazala mapu, aplikacija preuzima delove mape sa interneta:
 
 - **Android:** od servisa [OpenFreeMap](https://openfreemap.org/privacy/), koji koristi Cloudflare. Server vidi tvoju IP adresu i koji deo grada se prikazuje, ali ne i tvoju tačnu lokaciju. Prema svojoj politici, OpenFreeMap čuva zapise servera najviše 7 dana (do 30 dana kod bezbednosnih incidenata) i ne koristi kolačiće.
-- **iPhone:** Apple Mape, prema [Appleovoj politici privatnosti](https://www.apple.com/legal/privacy/).
+- **iPhone:** iz Apple Mapa. Apple vidi tvoju IP adresu i koji deo mape se prikazuje, prema [Appleovoj politici privatnosti](https://www.apple.com/legal/privacy/).
 
 Bez interneta mapa se ne učitava, a sve ostalo radi.
 
 ## Podsetnici
 
-Podsetnike pre isteka parkiranja zakazuje sam telefon. Nema servera za obaveštenja i ništa se ne šalje van telefona.
+Podsetnike pre isteka parkiranja zakazuje sam telefon. Nema servera za obaveštenja i ništa se ne šalje van telefona. Aplikacija traži dozvolu da ih prikaže; možeš da ih isključiš u aplikaciji ili u podešavanjima telefona, a sve ostalo i dalje radi.
 
 ## Napojnice (dobrovoljno)
 
@@ -78,7 +78,7 @@ Aplikacija je besplatna i ništa u njoj nije zaključano. Ako želiš, u Podeša
 
 ## Šta ne radimo
 
-Nemamo server sa tvojim podacima. Ne koristimo reklame, analitiku, alate za praćenje ni izveštaje o greškama. Ne prodajemo i ne delimo podatke, jer ih nemamo. Napojnice u celosti obrađuju Google ili Apple.
+Nemamo server sa tvojim podacima. Ne koristimo reklame, analitiku, alate za praćenje ni izveštaje o greškama. Ne prodajemo i ne delimo podatke, jer ih nemamo. Internet servisi navedeni iznad (GitHub Pages za podatke o zonama, OpenFreeMap ili Apple Mape za mapu) dobijaju samo ono što je tamo opisano, a tablice i istoriju parkiranja im aplikacija nikad ne šalje. Napojnice u celosti obrađuju Google ili Apple.
 
 ## Brisanje podataka
 

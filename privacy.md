@@ -6,7 +6,7 @@ lang: en
 
 # Privacy policy – Brzi Parking
 
-Last updated: 24 December 2026
+Last updated: 29 December 2026
 
 Brzi Parking ("we") is a free app for paying for parking by SMS in Novi Sad, Belgrade, Kragujevac and Subotica, Serbia. Contact: [brziparking@gmail.com](mailto:brziparking@gmail.com).
 
@@ -59,13 +59,13 @@ So that new or changed zones reach you without an app update, the app checks for
 To show the map, the app downloads map tiles from the internet:
 
 - **Android:** from [OpenFreeMap](https://openfreemap.org/privacy/), which uses Cloudflare. The server sees your IP address and which part of the city is shown, but not your exact location. According to its policy, OpenFreeMap keeps server logs for at most 7 days (up to 30 days for security incidents) and uses no cookies.
-- **iPhone:** Apple Maps, under [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+- **iPhone:** from Apple Maps. Apple sees your IP address and which part of the map is shown, under [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 
 Without internet the map doesn't load; everything else still works.
 
 ## Reminders
 
-Reminders before your parking ends are scheduled by the phone itself. There is no notification server and nothing is sent off the phone.
+Reminders before your parking ends are scheduled by the phone itself. There is no notification server and nothing is sent off the phone. The app asks for permission to show them; you can turn them off in the app or in your phone's settings, and everything else still works.
 
 ## Tips (optional)
 
@@ -78,7 +78,7 @@ The app is free and nothing in it is locked. If you want, you can leave a tip un
 
 ## What we don't do
 
-We have no server holding your data. We use no ads, analytics, tracking tools or crash reporting. We don't sell or share data, because we don't have any. Tips are handled entirely by Google or Apple.
+We have no server holding your data. We use no ads, analytics, tracking tools or crash reporting. We don't sell or share data, because we don't have any. The internet services named above (GitHub Pages for zone data, OpenFreeMap or Apple Maps for the map) get only what is described there, and the app never sends them your plates or parking history. Tips are handled entirely by Google or Apple.
 
 ## Deleting your data
 
