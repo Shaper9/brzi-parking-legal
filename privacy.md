@@ -6,17 +6,18 @@ lang: en
 
 # Privacy policy – Brzi Parking
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 Brzi Parking ("we") is a free app for paying for parking by SMS in Novi Sad, Belgrade, Kragujevac and Subotica, Serbia. Contact: [brziparking@gmail.com](mailto:brziparking@gmail.com).
 
 ## In short
 
 - No account, sign-up or login.
-- Your plates, parking history and location stay **only on your phone**. We don't receive, store or sell them.
+- Your plates and parking history stay **only on your phone**. We don't receive, store or sell them.
+- Your location is used on the phone to find the zone, and we don't receive it. To draw the map around you, the app asks a map service for that part of the city, so **the map service can tell roughly where you are** (see [Map](#map)).
 - The app has no ads, analytics, tracking or crash reporting.
 - Your plate leaves the phone only in the SMS you send to pay for parking.
-- From the internet the app downloads only map tiles and the latest public zone data. Those requests carry no personal data, only your IP address, as every internet request does.
+- From the internet the app downloads only map tiles and the latest public zone data. Those requests carry no plates or parking history, but they show your IP address, as every internet request does, and which part of the map or which city's zones you need.
 - Tips are optional and go only through Google Play or the App Store. We never see your card or bank details.
 
 ## What the app keeps on your phone
@@ -39,9 +40,10 @@ This data is kept in the app's local database and is not sent to us or anyone el
 
 ## Location
 
-- The app uses your location **only while it is open**, to find the city and the zone you are in. There is no background tracking.
-- Location is processed on the phone and is not sent to us.
-- You can refuse or revoke the permission in your phone's settings. You then pick the zone by hand.
+- The app uses your location **only while it is open**, to find the city and the zone you are in and to show the map around you. There is no background tracking.
+- The zone is found on the phone. We don't receive your location.
+- When the map is shown around you, the map service receives which part of the map is needed, and from that it can tell roughly where you are (see [Map](#map)).
+- You can refuse or revoke the permission in your phone's settings. You then pick the zone by hand, and the map opens on the city centre instead of around you.
 
 ## The payment SMS
 
@@ -56,9 +58,9 @@ So that new or changed zones reach you without an app update, the app checks for
 
 ## Map
 
-To show the map, the app downloads map tiles from the internet:
+To show the map, the app downloads pieces of it (map tiles) from the internet, over an encrypted connection. If location is on, those are the pieces around you, on the small map on the home screen too. The app doesn't send your coordinates, your plates or your name, but the pieces it asks for show the area you are in, about 3 km² or less. We use this only to show the map.
 
-- **Android:** from [OpenFreeMap](https://openfreemap.org/privacy/), which uses Cloudflare. The server sees your IP address and which part of the city is shown, but not your exact location. According to its policy, OpenFreeMap keeps server logs for at most 7 days (up to 30 days for security incidents) and uses no cookies.
+- **Android:** from [OpenFreeMap](https://openfreemap.org/privacy/), which uses Cloudflare. The server sees your IP address and which pieces of the map are asked for. According to its policy, OpenFreeMap keeps server logs for at most 7 days (up to 30 days for security incidents) and uses no cookies.
 - **iPhone:** from Apple Maps. Apple sees your IP address and which part of the map is shown, under [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 
 Without internet the map doesn't load; everything else still works.
@@ -78,7 +80,7 @@ The app is free and nothing in it is locked. If you want, you can leave a tip un
 
 ## What we don't do
 
-We have no server holding your data. We use no ads, analytics, tracking tools or crash reporting. We don't sell or share data, because we don't have any. The internet services named above (GitHub Pages for zone data, OpenFreeMap or Apple Maps for the map) get only what is described there, and the app never sends them your plates or parking history. Tips are handled entirely by Google or Apple.
+We have no server holding your data. We use no ads, analytics, tracking tools or crash reporting. We don't sell data. The internet services named above (GitHub Pages for zone data, OpenFreeMap or Apple Maps for the map) get only what is described there, because the app can't show the map or update the zones without it. The app never sends them your plates or parking history. Tips are handled entirely by Google or Apple.
 
 ## Deleting your data
 
@@ -91,7 +93,7 @@ The app is not directed at children and collects no data about them.
 
 ## Your rights
 
-Since we don't collect your personal data, there is nothing for us to show, correct or delete: it is all on your phone and under your control. For data from SMS payments, contact your mobile operator or your city's parking company (JKP). If you believe your rights have been violated, you can complain to Serbia's [Commissioner for Information of Public Importance and Personal Data Protection](https://www.poverenik.rs).
+We don't receive your personal data, so we have nothing to show, correct or delete: your plates, history and places are on your phone and under your control. We have no access to the map service's or GitHub's logs; for those, contact them under their privacy policies linked above. For data from SMS payments, contact your mobile operator or your city's parking company (JKP). If you believe your rights have been violated, you can complain to Serbia's [Commissioner for Information of Public Importance and Personal Data Protection](https://www.poverenik.rs).
 
 ## Changes
 

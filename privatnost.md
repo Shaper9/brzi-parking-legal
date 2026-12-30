@@ -6,17 +6,18 @@ lang: sr-Latn
 
 # Politika privatnosti – Brzi Parking
 
-Poslednja izmena: 29. decembar 2026.
+Poslednja izmena: 30. decembar 2026.
 
 Brzi Parking („mi”) je besplatna aplikacija za plaćanje parkinga SMS porukom u Novom Sadu, Beogradu, Kragujevcu i Subotici. Kontakt: [brziparking@gmail.com](mailto:brziparking@gmail.com).
 
 ## Ukratko
 
 - Nema naloga, registracije ni prijave.
-- Tvoje tablice, istorija parkiranja i lokacija ostaju **samo na tvom telefonu**. Mi ih ne dobijamo, ne čuvamo i ne prodajemo.
+- Tvoje tablice i istorija parkiranja ostaju **samo na tvom telefonu**. Mi ih ne dobijamo, ne čuvamo i ne prodajemo.
+- Lokacija se koristi na telefonu da bi se pronašla zona, i mi je ne dobijamo. Da bi nacrtala mapu oko tebe, aplikacija od servisa za mapu traži taj deo grada, pa **servis za mapu može da zna gde si otprilike** (vidi [Mapa](#mapa)).
 - Aplikacija nema reklame, analitiku, praćenje ni izveštaje o greškama.
 - Tablica napušta telefon jedino u SMS poruci kojom plaćaš parking.
-- Sa interneta aplikacija preuzima samo delove mape i najnovije javne podatke o zonama. Ti zahtevi ne nose lične podatke, osim tvoje IP adrese, kao svaki zahtev na internetu.
+- Sa interneta aplikacija preuzima samo delove mape i najnovije javne podatke o zonama. Ti zahtevi ne nose tablice ni istoriju parkiranja, ali se iz njih vidi tvoja IP adresa, kao kod svakog zahteva na internetu, i koji deo mape ili zone kog grada su ti potrebni.
 - Napojnice su dobrovoljne i idu samo preko Google Playa ili App Storea. Podatke tvoje kartice ili računa nikad ne vidimo.
 
 ## Šta aplikacija čuva na tvom telefonu
@@ -39,9 +40,10 @@ Ovi podaci se čuvaju u lokalnoj bazi aplikacije i ne šalju se nama ni bilo kom
 
 ## Lokacija
 
-- Aplikacija koristi lokaciju **samo dok je otvorena**, da bi pronašla grad i zonu u kojoj si. Nema praćenja u pozadini.
-- Lokacija se obrađuje na telefonu i ne šalje se nama.
-- Dozvolu možeš da ne daš ili da je povučeš u podešavanjima telefona. Tada zonu biraš ručno.
+- Aplikacija koristi lokaciju **samo dok je otvorena**, da bi pronašla grad i zonu u kojoj si i prikazala mapu oko tebe. Nema praćenja u pozadini.
+- Zona se određuje na telefonu. Mi tvoju lokaciju ne dobijamo.
+- Kad se prikazuje mapa oko tebe, servis za mapu dobija podatak koji deo mape je potreban i po tome može da zna gde si otprilike (vidi [Mapa](#mapa)).
+- Dozvolu možeš da ne daš ili da je povučeš u podešavanjima telefona. Tada zonu biraš ručno, a mapa se otvara na centru grada umesto oko tebe.
 
 ## SMS za plaćanje
 
@@ -56,9 +58,9 @@ Da bi nove ili izmenjene zone stigle do tebe bez ažuriranja aplikacije, aplikac
 
 ## Mapa
 
-Da bi prikazala mapu, aplikacija preuzima delove mape sa interneta:
+Da bi prikazala mapu, aplikacija preuzima njene delove sa interneta, preko šifrovane veze. Ako je lokacija uključena, to su delovi oko tebe, i za malu mapu na početnom ekranu. Aplikacija ne šalje tvoje koordinate, tablice ni ime, ali se po traženim delovima vidi područje u kom si, oko 3 km² ili manje. To koristimo samo za prikaz mape.
 
-- **Android:** od servisa [OpenFreeMap](https://openfreemap.org/privacy/), koji koristi Cloudflare. Server vidi tvoju IP adresu i koji deo grada se prikazuje, ali ne i tvoju tačnu lokaciju. Prema svojoj politici, OpenFreeMap čuva zapise servera najviše 7 dana (do 30 dana kod bezbednosnih incidenata) i ne koristi kolačiće.
+- **Android:** od servisa [OpenFreeMap](https://openfreemap.org/privacy/), koji koristi Cloudflare. Server vidi tvoju IP adresu i koji delovi mape se traže. Prema svojoj politici, OpenFreeMap čuva zapise servera najviše 7 dana (do 30 dana kod bezbednosnih incidenata) i ne koristi kolačiće.
 - **iPhone:** iz Apple Mapa. Apple vidi tvoju IP adresu i koji deo mape se prikazuje, prema [Appleovoj politici privatnosti](https://www.apple.com/legal/privacy/).
 
 Bez interneta mapa se ne učitava, a sve ostalo radi.
@@ -78,7 +80,7 @@ Aplikacija je besplatna i ništa u njoj nije zaključano. Ako želiš, u Podeša
 
 ## Šta ne radimo
 
-Nemamo server sa tvojim podacima. Ne koristimo reklame, analitiku, alate za praćenje ni izveštaje o greškama. Ne prodajemo i ne delimo podatke, jer ih nemamo. Internet servisi navedeni iznad (GitHub Pages za podatke o zonama, OpenFreeMap ili Apple Mape za mapu) dobijaju samo ono što je tamo opisano, a tablice i istoriju parkiranja im aplikacija nikad ne šalje. Napojnice u celosti obrađuju Google ili Apple.
+Nemamo server sa tvojim podacima. Ne koristimo reklame, analitiku, alate za praćenje ni izveštaje o greškama. Ne prodajemo podatke. Internet servisi navedeni iznad (GitHub Pages za podatke o zonama, OpenFreeMap ili Apple Mape za mapu) dobijaju samo ono što je tamo opisano, jer aplikacija bez toga ne može da prikaže mapu ni da ažurira zone. Tablice i istoriju parkiranja im aplikacija nikad ne šalje. Napojnice u celosti obrađuju Google ili Apple.
 
 ## Brisanje podataka
 
@@ -91,7 +93,7 @@ Aplikacija nije namenjena deci i ne prikuplja podatke o njima.
 
 ## Tvoja prava
 
-Pošto ne prikupljamo tvoje podatke o ličnosti, nemamo šta da ti pokažemo, ispravimo ili obrišemo: sve je na tvom telefonu i pod tvojom kontrolom. Za podatke iz SMS plaćanja obrati se svom mobilnom operateru ili javnom komunalnom preduzeću za parking svog grada. Ako misliš da su ti prava prekršena, možeš da podneseš pritužbu [Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti](https://www.poverenik.rs).
+Mi ne dobijamo tvoje podatke o ličnosti, pa nemamo šta da ti pokažemo, ispravimo ili obrišemo: tablice, istorija i mesta su na tvom telefonu i pod tvojom kontrolom. Zapisima servisa za mapu i GitHuba nemamo pristup; za njih se obrati tim servisima, prema njihovim politikama privatnosti navedenim iznad. Za podatke iz SMS plaćanja obrati se svom mobilnom operateru ili javnom komunalnom preduzeću za parking svog grada. Ako misliš da su ti prava prekršena, možeš da podneseš pritužbu [Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti](https://www.poverenik.rs).
 
 ## Izmene
 
